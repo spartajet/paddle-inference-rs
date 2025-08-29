@@ -15,6 +15,7 @@ keywords = [
 categories = ["science", "api-bindings"]
 readme = "README.md"
 authors = ["Dr.Guo"]
+exclude = ["paddle/lib"]
 
 [package.metadata.docs.rs]
 features = ["gen"]
