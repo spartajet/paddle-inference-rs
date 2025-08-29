@@ -2,15 +2,30 @@
 name = "paddle-inference-rs"
 version = "0.1.0"
 edition = "2024"
+description = "Rust bindings for PaddlePaddle inference library"
+repository = "https://github.com/your-username/paddle-inference-rs"
+license = "MIT"
+keywords = [
+    "paddlepaddle",
+    "inference",
+    "deep-learning",
+    "ai",
+    "machine-learning",
+]
+categories = ["science", "api-bindings"]
+readme = "README.md"
+authors = ["Dr.Guo"]
+
+[package.metadata.docs.rs]
+features = ["gen"]
 
 [dependencies]
 anyhow = "1"
 
 [build-dependencies]
 anyhow = "1"
-bindgen = "0"
-
+bindgen = { version = "0", optional = true }
 
 [features]
 default = []
-gen = []
+gen = ["bindgen"]

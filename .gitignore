@@ -1,1 +1,36 @@
+# Rust build artifacts
 /target
+**/*.rs.bk
+Cargo.lock
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Generated bindings (should be committed but sometimes generated during development)
+src/paddle_inference.rs
+
+# Documentation
+/doc/
+
+# Backup files
+*.backup
+*.orig
+
+# Logs
+*.log
+
+# Temporary files
+/tmp
