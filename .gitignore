@@ -34,5 +34,3 @@ src/paddle_inference.rs
 
 # Temporary files
 /tmp
-
-lib/
