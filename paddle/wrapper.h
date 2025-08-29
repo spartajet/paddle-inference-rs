@@ -1,0 +1,7 @@
+#include "include/pd_common.h"
+#include "include/pd_config.h"
+#include "include/pd_inference_api.h"
+#include "include/pd_predictor.h"
+#include "include/pd_tensor.h"
+#include "include/pd_types.h"
+#include "include/pd_utils.h"

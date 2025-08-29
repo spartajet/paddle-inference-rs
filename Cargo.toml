@@ -1,0 +1,16 @@
+[package]
+name = "paddle-inference-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+
+[build-dependencies]
+anyhow = "1"
+bindgen = "0"
+
+
+[features]
+default = []
+gen = []
