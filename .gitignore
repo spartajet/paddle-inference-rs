@@ -29,8 +29,10 @@ src/paddle_inference.rs
 *.backup
 *.orig
 
-# Logs
+# Logsliblib
 *.log
 
 # Temporary files
 /tmp
+
+lib/
